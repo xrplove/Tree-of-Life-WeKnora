@@ -1,6 +1,6 @@
 # Install torch/torchvision for the target CPU/CUDA/MPS platform separately.
 # Versions below match the WeMM model card and the validated service environment.
-transformers==5.2.0
+transformers==5.10.1
 qwen-vl-utils==0.0.14
 accelerate>=1.1.0,<2
 fastapi>=0.115,<1
